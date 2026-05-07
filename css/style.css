@@ -1,0 +1,1172 @@
+/* Базовые стили и сброс */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header {
+    background: rgba(15, 12, 41, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #302b63;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo img {
+    height: 100px;
+    width: 100px;
+    border-radius: 25px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-list a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    background: #302b63;
+    color: #ff416c;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 80vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+}
+
+.about-h {
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+    font-size: 45px;
+    margin-top: 20px;
+}
+
+.about-content p {
+    font-size: 20px;
+}
+
+.hero p {
+    font-size: 30px;
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+}
+
+.cta-button {
+    background: linear-gradient(45deg, #ff416c, #ff6b8b);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    border-radius: 50px;
+    margin-top: 20px;
+    font-weight: 600;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.cta-button a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 65, 108, 0.3);
+    background: linear-gradient(45deg, #fc1b4f, #ff416c);
+}
+
+/* Hero Slider */
+.hero-slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+/* Featured Games */
+.featured-games {
+    padding: 4rem 0;
+    background: rgba(36, 36, 62, 0.5);
+}
+
+.featured-games h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #ff416c;
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.game-card {
+    background: rgba(48, 43, 99, 0.7);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.game-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.game-info {
+    padding: 1.5rem;
+}
+
+.game-title {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.game-genre {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.game-rating {
+    color: gold;
+}
+
+.games-filter {
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+#genreFilter {
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+    border-color: #5227b1;
+    border-width: 3px;
+    font-weight: 600;
+    background: #302b63;
+    color: #ff416c;
+    cursor: pointer;
+}
+
+#genreFilter:hover {
+    border-color: #ff416c;
+    background-color: #150039;
+}
+
+.games-h1 {
+    margin-top: 15px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+    font-size: 45px;
+}
+
+.details-btn {
+    padding: 10px 30px;
+    margin-top: 30px;
+    font-size: 17px;
+    border-radius: 15px;
+    border-color: #5d46ff;
+    border-width: 5px;
+    background-color: #5f00ff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.details-btn:hover {
+    background: #302b63;
+    color: #ff416c;
+    border-color: #ff416c;
+}
+
+#searchGames {
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+    width: 550px;
+    font-size: 20px;
+    border-radius: 15px;
+    background: #302b63;
+    color: #ff416c;
+    border-color: #7b40ff;
+    border-width: 3px;
+}
+
+#searchGames:hover {
+    border-color: #ff416c;
+    background: none;
+}
+
+/* Latest News */
+.latest-news {
+    padding: 4rem 0;
+}
+
+.latest-news h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #00b4d8;
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+}
+
+.news-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.news-card {
+    background: rgba(15, 12, 41, 0.8);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.news-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 1.5rem;
+}
+
+.news-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.news-date {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.news-h1 {
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+
+/* User Menu */
+.user-menu {
+    position: relative;
+}
+
+.reviews-h1 {
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background: rgba(15, 12, 41, 0.95);
+    border-radius: 8px;
+    min-width: 200px;
+    z-index: 1000;
+}
+
+.user-menu:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 0.8rem 1.2rem;
+    text-decoration: none;
+    color: #e0e0e0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-menu a:hover {
+    background: #302b63;
+}
+
+/* Footer */
+.footer {
+    background: rgba(15, 12, 41, 0.95);
+    padding: 3rem 0 1rem;
+    border-top: 2px solid #302b63;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 1rem;
+    color: #ff416c;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: #e0e0e0;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #ff416c;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #888;
+}
+
+/* Team Members */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.team-member {
+    background: rgba(48, 43, 99, 0.7);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.team-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1rem;
+    display: block;
+}
+
+.position {
+    color: #00b4d8;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+/* Contact Page */
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.contact-info h2,
+.profile-stats h2 {
+    margin-bottom: 1rem;
+    color: #ff416c;
+}
+
+.contact-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* Profile Page */
+.profile-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.user-avatar-large {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+.change-avatar-btn {
+    background: #302b63;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(48, 43, 99, 0.7);
+    border-radius: 8px;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ff416c;
+}
+
+.about-content {
+    margin-bottom: 20px;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Review Cards */
+.review-card {
+    background: rgba(48, 43, 99, 0.7);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.review-card h3 {
+    color: #00b4d8;
+    margin-bottom: 0.5rem;
+}
+
+/* Full News View */
+.news-card.full {
+    margin-bottom: 2rem;
+}
+
+.read-more-btn {
+    background: #302b63;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    padding: 15px 447px;
+    font-size: 20px;
+}
+
+.read-more-btn:hover {
+    background: #ff416c;
+}
+
+/* Mobile Menu Toggle */
+.mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* Loading States */
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: #888;
+}
+
+/* Error Messages */
+.error-message {
+    background: #ff416c;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+}
+
+/* Success Messages */
+.success-message {
+    background: #00b4d8;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+
+    .contact-content,
+    .profile-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Модальные окна */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+    background: rgba(15, 12, 41, 0.95);
+    margin: 5% auto;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #888;
+}
+
+.close:hover {
+    color: white;
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.switch-text a {
+    color: #ff416c;
+    text-decoration: none;
+}
+
+.switch-text a:hover {
+    text-decoration: underline;
+}
+
+/* Стили для форм внутри модальных окон */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    color: rgb(0, 0, 0);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: #302b63;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.submit-btn:hover {
+    background: #ff416c;
+}
+
+/* User Menu */
+.user-menu {
+    position: relative;
+    display: inline-block;
+}
+
+.user-avatar {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.user-avatar img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #302b63;
+}
+
+/* Выпадающее меню */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 8px;
+    background: rgba(15, 12, 41, 0.95);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    min-width: 180px;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+}
+
+.dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 16px;
+    color: white;
+    text-decoration: none;
+    transition: background 0.2s;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-menu a:hover {
+    background: #302b63;
+}
+
+/* Поведение при наведении */
+.user-menu:active .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Поведение при наведении */
+.user-menu:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Кнопка авторизации */
+.auth-btn {
+    background: #302b63;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    background: #ff416c;
+}
+
+/* Модальное окно верификации */
+#verificationModal .modal-content {
+    max-width: 450px;
+}
+
+#verificationModal p {
+    margin-bottom: 1rem;
+    color: #888;
+}
+
+#verificationModal input {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/* Avatar Upload Styles */
+.avatar-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.current-avatar {
+    margin-bottom: 1rem;
+}
+
+.user-avatar-large {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #302b63;
+}
+
+.avatar-upload-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.upload-btn {
+    background: #302b63;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.upload-btn:hover {
+    background: #ff416c;
+}
+
+.save-avatar-btn,
+.reset-avatar-btn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.save-avatar-btn {
+    background: #00b4d8;
+    color: white;
+}
+
+.save-avatar-btn:disabled {
+    background: #888;
+    cursor: not-allowed;
+}
+
+.reset-avatar-btn {
+    background: #ff9e9e;
+    color: #333;
+}
+
+.preview-container {
+    margin-top: 1rem;
+}
+
+.avatar-preview {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00b4d8;
+}
+
+/* Profile Page Styles */
+.profile-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(15, 12, 41, 0.95);
+    border-radius: 12px;
+}
+
+.profile-form {
+    margin-top: 2rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #302b63;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    color: rgb(255, 255, 255);
+    box-sizing: border-box;
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 2rem;
+}
+
+.save-profile-btn {
+    background: #00b4d8;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.save-profile-btn:hover {
+    background: #0096c7;
+}
+
+.cancel-btn {
+    background: #ff9e9e;
+    color: #333;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Avatar Upload Styles (продолжение) */
+.avatar-section {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.user-avatar-large {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #302b63;
+}
+
+.upload-btn {
+    background: #302b63;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.upload-btn:hover {
+    background: #ff416c;
+}
+
+.preview-container {
+    margin-top: 1rem;
+}
+
+.avatar-preview {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00b4d8;
+}
+
+.user-profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #007bff;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    min-width: 180px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.profile-dropdown.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-item {
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group .dropdown-item:hover {
+    background: #f8f9fa;
+}
+
+/* Тёмная тема */
+.dark-theme {
+    --bg-color: #1a1a1a;
+    --text-color: #f0f0f0;
+    --card-bg: #2d2d2d;
+    --border-color: #404040;
+    --input-bg: #3d3d3d;
+    --input-border: #505050;
+}
+
+.dark-theme body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.dark-theme .nav a {
+    color: var(--text-color);
+}
+
+.dark-theme .settings-container {
+    background-color: var(--card-bg);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dark-theme label {
+    color: var(--text-color);
+}
+
+.dark-theme input,
+.dark-theme select {
+    background-color: var(--input-bg);
+    border-color: var(--input-border);
+    color: var(--text-color);
+}
+
+.dark-theme .tab-btn {
+    background: #3d3d3d;
+    color: var(--text-color);
+}
+
+.dark-theme .tab-btn.active {
+    background: #007bff;
+    color: white;
+}
+
+.dark-theme .btn-primary {
+    background: #0056b3;
+}
+
+.dark-theme .slider {
+    background-color: #6c757d;
+}
+
+.dark-theme .slider:before {
+    background-color: white;
+}
+
+.dark-theme .toggle-setting {
+    border-bottom-color: var(--border-color);
+}
+
+.warning-box {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    padding: 12px;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.input-confirm {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+.btn-danger {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background: #c82333;
+}
+
+/* Map */
+.map {
+    height: 600px;
+    width: 63%;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    background-color: #0f0c29;
+    border-width: 10px;
+    border-color: #150039;
+}
+
+.contact-section {
+    margin-bottom: 30px;
+}
+
+.contact-h1 {
+    text-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+    margin-bottom: 25px;
+    font-size: 45px;
+}
